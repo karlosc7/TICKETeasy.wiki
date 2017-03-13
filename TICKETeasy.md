@@ -1,0 +1,25 @@
+**¿Quién forma la empresa?**
+La empresa a crear está formada por un jefe encargado de que el sistema no falle y de dar a conocer su infraestructura. Dos coordinadores que son un administrador del sistema y un programador. Y por debajo de ellos hay técnicos que se encargan de todo el funcionamiento del sistema y de la web.
+¿Qué tipo de empresa es?
+Forma Jurídica
+Se optara por la forma de Empresa Individual, como trabajador Autónomo, por su sencillez a la hora de efectuar el pago de Impuestos y su menor cuantía.
+En un futuro, se planteara el pasar a una SL en caso de que se vea necesario o útil por el volumen de negocio.
+
+**La empresa consta de:**
+•	1 CEO
+•	4 Administradores de Sistemas en Red
+•	2 Diseñadores Web / Programadores
+
+
+La empresa tiene 1 planta del edificio Torre Móstoles que tendrá la siguiente configuración:
+Vista aérea de la planta de la empresa:
+Trabajo de investigación de la parte hardware y comportamiento de este ante las visitas.
+Plan de inversión y gasto
+Inversión inicial de la empresa Ticketeasy
+o	Equipos Servidores 
+o	Equipos Informático: 7 CPU, 7 pantallas, 1 impresora, 1 teléfono
+o	Servidores 2/3 servidores
+o	Mobiliario: 7 Mesas 1 Escritorio, 7 Sillas oficina, 3-6 sillas para espera. Diverso material de decoración según necesidades. 
+o	Creación de Empresa. Trabajador Autónomo, gastos varios de constitución de empresa. 550€
+o	Despacho: Gastos iniciales de alquiler, solicitud de licencia de apertura, etc. 2000€
+o	Dinero inicial para el desarrollo del negocio durante los primeros meses. (Gas, Electricidad, Teléfono, etc.) 2000€
