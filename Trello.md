@@ -1,1 +1,0 @@
-Metodología de trabajo Scrum con Trello.
