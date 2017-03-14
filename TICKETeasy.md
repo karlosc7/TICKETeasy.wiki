@@ -1,14 +1,17 @@
-**¿Quién forma la empresa?**
+_**¿Quién forma la empresa?**_
+
 La empresa a crear está formada por un jefe encargado de que el sistema no falle y de dar a conocer su infraestructura. Dos coordinadores que son un administrador del sistema y un programador. Y por debajo de ellos hay técnicos que se encargan de todo el funcionamiento del sistema y de la web.
-¿Qué tipo de empresa es?
+
+_**¿Qué tipo de empresa es?**_
 Forma Jurídica
 Se optara por la forma de Empresa Individual, como trabajador Autónomo, por su sencillez a la hora de efectuar el pago de Impuestos y su menor cuantía.
 En un futuro, se planteara el pasar a una SL en caso de que se vea necesario o útil por el volumen de negocio.
 
 **La empresa consta de:**
-•	1 CEO
-•	4 Administradores de Sistemas en Red
-•	2 Diseñadores Web / Programadores
+
+* •	1 CEO
+* •	4 Administradores de Sistemas en Red
+* •	2 Diseñadores Web / Programadores
 
 
 La empresa tiene 1 planta del edificio Torre Móstoles que tendrá la siguiente configuración:
