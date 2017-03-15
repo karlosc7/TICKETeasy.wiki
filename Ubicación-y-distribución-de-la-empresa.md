@@ -7,3 +7,5 @@ La ubicación de la empresa estará en el Parque Tecnológico ASIR UE, Edificio 
 _**Distribución**_
 
 ![PlanoTicketeasy](https://fotos.subefotos.com/40fba7c7fe554a7f3fc9301b267a9c52o.png)
+
+El suelo será suelo técnico para poder pasar por así el cableado dentro de tubos aislados.
