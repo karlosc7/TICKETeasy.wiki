@@ -1,5 +1,9 @@
 _**Ubicación**_
 
+La ubicación de la empresa estará en el Parque Tecnológico ASIR Móstoles, Edificio B, Planta 1 C.
+
+![ParqueTec](https://fotos.subefotos.com/fef708cfea69e28726109a0bb19377a0o.jpg)
+
 _**Distribución**_
 
 ![PlanoTicketeasy](https://fotos.subefotos.com/40fba7c7fe554a7f3fc9301b267a9c52o.png)
