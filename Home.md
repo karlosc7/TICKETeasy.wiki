@@ -11,7 +11,7 @@ _**Asignaturas que engloban el proyecto**_
 1. Hardware
 1. Redes de ordenadores / Servicios de Red e Internet
 1. Implantación y Administración de Sistemas Operativos
-1. Lenguaje de Marcas/Implantación de Aplicaciones Web
+1. Lenguaje de Marcas / Implantación de Aplicaciones Web
 1. Seguridad y Alta Disponibilidad
 1. Bases de Datos / Administración de Sistemas Gestores de BBDD
 1. Formación y Orientación Laboral / Empresa e iniciativa emprendedora
