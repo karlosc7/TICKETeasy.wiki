@@ -11,3 +11,9 @@ Entramos en Google Chrome y pinchamos en añadir extensiones para Chrome. Una ve
 Aquí podemos ver nuestro tablero en el que haré de Scrum Master y planificaré mis tareas para el proyecto.
 
 ![MiZenHub](https://fotos.subefotos.com/c5284dfad029e8e2a3081a4b3e52ffe8o.png)
+
+Con esta herramienta es sencillo trabajar creamos una nueva edición le damos un nombre y una descripción a la tarea, le asignamos la persona que va a hacer el trabajo y otras muchas opciones.
+![NuevoElemento](https://fotos.subefotos.com/458f42c55913a8bea7a6fcdf87e7ea2co.png)
+
+Además le podemos poner etiquetas como error, duplicado o ayuda.
+![Labels](https://fotos.subefotos.com/546b0bbd1522e52d94a161eec35e1faco.png)
