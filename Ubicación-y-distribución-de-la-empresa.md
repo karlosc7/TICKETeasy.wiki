@@ -2,4 +2,4 @@ _**Ubicación**_
 
 _**Distribución**_
 
-![Plano_empresa](https://fotos.subefotos.com/6a18ac5b99704fda47df626d3d588526o.png)
+![PlanoTicketeasy](https://fotos.subefotos.com/40fba7c7fe554a7f3fc9301b267a9c52o.png)
