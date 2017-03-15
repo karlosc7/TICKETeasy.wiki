@@ -17,3 +17,7 @@ Con esta herramienta es sencillo trabajar creamos una nueva edición le damos un
 
 Además le podemos poner etiquetas como error, duplicado o ayuda.
 ![Labels](https://fotos.subefotos.com/546b0bbd1522e52d94a161eec35e1faco.png)
+
+**Funcionamiento de la metodología en TICKETeasy**
+
+![Funcionamiento](https://fotos.subefotos.com/66576ff03c26c1ad8ec91db7d3dbfde5o.png)
