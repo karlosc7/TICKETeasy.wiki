@@ -14,7 +14,7 @@ En un futuro, se planteara el pasar a una SL en caso de que se vea necesario o �
 * 	2 Diseñadores Web / Programadores
 
 
-La empresa tiene 1 planta del edificio Torre Móstoles que tendrá la siguiente configuración:
+La empresa tiene 1 planta del edificio B en el Parque Tecnológico ASIR que tendrá la siguiente configuración:
 Vista aérea de la planta de la empresa:
 Trabajo de investigación de la parte hardware y comportamiento de este ante las visitas.
 Plan de inversión y gasto
