@@ -1,5 +1,5 @@
 **_Red empresa_**
-![Esquema](https://fotos.subefotos.com/a7cfca82afe07aaa29dc4bbe927d6d8bo.png)
+![Tracert](https://fotos.subefotos.com/a8bc0b17317694858452b6484eed8c0fo.png)
 _**Rack**_
 
 El rack se encuentra en la sala de CPD. Esta sala esta pensada para poder ampliar en el futuro la cantidad de servidores.
