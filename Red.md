@@ -1,3 +1,6 @@
+_**Esquema físico**_
+![Esquema](https://fotos.subefotos.com/0ba6befe00236cbb88c754efa53deefeo.png)
+
 **_Red empresa_**
 
 Esquema y simulación con Packet Tracer.
