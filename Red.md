@@ -1,4 +1,6 @@
 **_Red empresa_**
+
+Esquema y simulación con Packet Tracer.
 ![Tracert](https://fotos.subefotos.com/a8bc0b17317694858452b6484eed8c0fo.png)
 _**Rack**_
 
