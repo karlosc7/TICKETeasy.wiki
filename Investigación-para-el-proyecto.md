@@ -14,3 +14,8 @@ _**Servidor encontrado**_
 _Servidor DELL para rack PowerEdge R430. Especificaciones:_
 Chasis de hasta 4 unidades de disco duro de 3,5" con procesador Intel® Xeon® E5-2603, RAM de 8 GB, unidad SATA de 1 TB a 7200 rpm.
 
+Ampliable con vistas a un futuro:
+* 12 ranuras DIMM: Memoria DDR4  
+* 10 discos duros de 2,5" de alto nivel
+* 2 ranuras PCIe Gen3
+
