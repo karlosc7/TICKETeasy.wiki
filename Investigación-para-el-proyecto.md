@@ -9,3 +9,8 @@ La idea principal del proyecto es crear un servicio al que puedan acceder una al
 •	Ejemplo con 8 GB de RAM: (8192-800)/10= 740 conexiones
 •	Esto sería utópico porque estaríamos consumiendo el 100% de la RAM
 
+Servidor encontrado
+
+Servidor DELL para rack PowerEdge R430. Especificaciones:
+Chasis de hasta 4 unidades de disco duro de 3,5" con procesador Intel® Xeon® E5-2603, RAM de 8 GB, unidad SATA de 1 TB a 7200 rpm.
+
