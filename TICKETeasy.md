@@ -25,8 +25,4 @@ Inversión inicial de la empresa Ticketeasy
 9 portátiles, Portátil Asus X540SA-XX311T con Intel, 4GB, 500GB, 15,6"" con Panda Antivirus.
  1 impresora, Impresora fotográfica de inyección Canon Pixma MG3550 Negra.
  1 teléfono
-* 	Servidores 2/3 servidores
 * 	Mobiliario: 7 Mesas 1 Escritorio, 7 Sillas oficina, 3-6 sillas para espera. Diverso material de decoración según necesidades. 
-* 	Creación de Empresa. Trabajador Autónomo, gastos varios de constitución de empresa. 550€
-* 	Despacho: Gastos iniciales de alquiler, solicitud de licencia de apertura, etc. 2000€
-* 	Dinero inicial para el desarrollo del negocio durante los primeros meses. (Gas, Electricidad, Teléfono, etc.) 2000€
