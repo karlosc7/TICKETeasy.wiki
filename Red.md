@@ -9,3 +9,7 @@ _**Rack**_
 
 El rack se encuentra en la sala de CPD. Esta sala esta pensada para poder ampliar en el futuro la cantidad de servidores.
 ![Rack](https://fotos.subefotos.com/80bb2717c3a72363b3958bfa03bc2d31o.png)
+
+_**Montaje de la red**_
+![herramientas](https://fotos.subefotos.com/c24ff4e41a8bafe91337f01e0bdb77cco.jpg)
+Lo primero de todo será conseguir unas buenas herramientas de red. Comprar unos cables y conectores RJ-45 para montarlos según las normas TIA/EIA T-568 B. Después conectaremos los servidores a la red.
