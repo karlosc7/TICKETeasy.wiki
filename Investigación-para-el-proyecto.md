@@ -9,7 +9,7 @@ La idea principal del proyecto es crear un servicio al que puedan acceder una al
 1. 	Ejemplo con 8 GB de RAM: (8192-800)/10= 740 conexiones
 1. 	Esto sería utópico porque estaríamos consumiendo el 100% de la RAM
 
-_**Servidor encontrado**_
+_**Servidores encontrado**_
 
 _Servidor DELL para rack PowerEdge R430. Especificaciones:_
 Chasis de hasta 4 unidades de disco duro de 3,5" con procesador Intel® Xeon® E5-2603, RAM de 8 GB, unidad SATA de 1 TB a 7200 rpm.
@@ -18,4 +18,15 @@ Ampliable con vistas a un futuro:
 * 12 ranuras DIMM: Memoria DDR4  
 * 10 discos duros de 2,5" de alto nivel
 * 2 ranuras PCIe Gen3
+
+_Servidor DELL Poweredge R230 | Better. Especificaciones:_
+Intel® Xeon® E3-1220 v5 3.0GHz, 8M cache, 4C/4T, turbo (80W)
+RAM de 4GB UDIMM, 2133MT/s, unidad SATA 1TB 7200 rpm.
+
+Ampliable con vistas a un futuro:
+* 4 ranuras DIMM: Memoria DDR4  
+* 10 discos duros de 2,5" de alto nivel
+* 2 ranuras PCIe Gen3
+
+Precio: 1107€ / 863€
 
