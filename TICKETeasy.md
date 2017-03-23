@@ -19,8 +19,12 @@ Vista aérea de la planta de la empresa:
 Trabajo de investigación de la parte hardware y comportamiento de este ante las visitas.
 Plan de inversión y gasto
 Inversión inicial de la empresa Ticketeasy
-* 	Equipos Servidores 
-* 	Equipos Informático: 7 CPU, 7 pantallas, 1 impresora, 1 teléfono
+* 	Equipos Servidores: 
+4 Servidores DELL Poweredge R230 | Better.
+* 	Equipos Informático: 
+9 portátiles, Portátil Asus X540SA-XX311T con Intel, 4GB, 500GB, 15,6"" con Panda Antivirus.
+ 1 impresora, Impresora fotográfica de inyección Canon Pixma MG3550 Negra.
+ 1 teléfono
 * 	Servidores 2/3 servidores
 * 	Mobiliario: 7 Mesas 1 Escritorio, 7 Sillas oficina, 3-6 sillas para espera. Diverso material de decoración según necesidades. 
 * 	Creación de Empresa. Trabajador Autónomo, gastos varios de constitución de empresa. 550€
