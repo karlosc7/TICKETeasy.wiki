@@ -15,12 +15,12 @@ En un futuro, se planteara el pasar a una SL en caso de que se vea necesario o �
 * 	4 Administradores de Sistemas en Red
 * 	2 Diseñadores Web / Programadores
 
+La empresa se encuentra en el Parque Tecnológico ASIR UE, edificio B, planta 1C.
 
-La empresa se encuentra en el Parque Tecnológico ASIR UE, edificio B, planta 1C y tendrá la siguiente configuración:
-Vista aérea de la planta de la empresa:
-Trabajo de investigación de la parte hardware y comportamiento de este ante las visitas.
-Plan de inversión y gasto
-Inversión inicial de la empresa Ticketeasy
+_Plan de inversión y gasto:_
+
+_**Inversión inicial de la empresa Ticketeasy**_
+
 * 	Equipos Servidores: 
 4 Servidores DELL Poweredge R230 | Better.
 * 	Equipos Informático: 
