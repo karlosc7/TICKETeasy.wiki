@@ -3,6 +3,7 @@ _**¿Quién forma la empresa?**_
 La empresa a crear está formada de manera jerárquica por un CEO encargado de la supervisión del sistema y de dar a conocer su infraestructura y su idea. Dos coordinadores que son un administrador del sistema y un programador. Y por debajo de ellos hay técnicos que se encargan de todo el funcionamiento del sistema y de la web.
 
 _**¿Qué tipo de empresa es?**_
+
 Forma Jurídica
 
 Se optara por la forma de Empresa Individual, como trabajador Autónomo, por su sencillez a la hora de efectuar el pago de Impuestos y su menor cuantía.
