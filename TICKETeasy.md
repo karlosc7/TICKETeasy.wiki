@@ -4,6 +4,7 @@ La empresa a crear está formada de manera jerárquica por un CEO encargado de l
 
 _**¿Qué tipo de empresa es?**_
 Forma Jurídica
+
 Se optara por la forma de Empresa Individual, como trabajador Autónomo, por su sencillez a la hora de efectuar el pago de Impuestos y su menor cuantía.
 En un futuro, se planteara el pasar a una SL en caso de que se vea necesario o útil por el volumen de negocio.
 
