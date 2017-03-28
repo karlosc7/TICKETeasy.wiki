@@ -1,6 +1,9 @@
 _**Esquema físico**_
 ![Esquema](https://fotos.subefotos.com/0ba6befe00236cbb88c754efa53deefeo.png)
 
+_**Contratación de red para empresa**_
+39,67€, 300MB Simétricos
+
 **_Red empresa_**
 
 Esquema y simulación con Packet Tracer.
