@@ -1,4 +1,4 @@
-Inventario de los servidores que se van a utilizar en este proyecto. Los cuatro servidores serán de la misma marca y tendrán las mismas características.
+Inventario de los servidores que se van a utilizar en este proyecto. Serán servidores dedicados. El servicio hospedará el alojamiento web de Ticketeasy y en un futuro podrá seguir creciendo, según aumente la empresa y su complejidad. Los cuatro servidores serán de la misma marca y tendrán las mismas características.
 
 
 Procesador
