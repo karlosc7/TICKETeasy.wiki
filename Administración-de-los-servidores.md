@@ -2,7 +2,7 @@ _**Administración de los servidores**_
 
 Nombres: Frodo, Gandalf, Aragorn, Legolas
 
-User: Ticket
+User: ticket
 
 Contraseña: *******
 
