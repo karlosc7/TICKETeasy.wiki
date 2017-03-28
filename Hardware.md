@@ -1,4 +1,4 @@
-Inventario
+Inventario de los servidores que se van a utilizar en este proyecto. Los cuatro servidores serán de la misma marca y tendrán las mismas características.
 
 
 Procesador
