@@ -1,1 +1,30 @@
 Inventario
+
+
+Procesador
+
+    1 procesador de las siguientes gamas:
+    Gama de procesadores Intel® Xeon® E3-1200 v5
+    Intel Pentium®
+    Intel Core i3®
+    Intel Celeron®
+
+Sistema operativo
+
+    Microsoft® Windows Server® 2012
+    Microsoft Windows Server 2012 R2, x64
+    Red Hat® Enterprise Linux®
+    VMware® Vsphere® 2015
+    Microsoft® Windows Server® 2016
+    SUSE® Linux Enterprise Server®
+
+Conjunto de chips
+
+    Intel C236
+
+Memoria1
+
+    Arquitectura: hasta DIMM DDR4 a 2133 MT/s
+    Tipo de memoria: UDIMM
+    Sockets del módulo de memoria: 4
+    RAM máxima: hasta 64 GB
