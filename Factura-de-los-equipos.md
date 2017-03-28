@@ -1,5 +1,5 @@
 _**Factura de los equipos comprados para Ticketeasy**_
-![factura](https://fotos.subefotos.com/267ab7e9a08569e50e542e808202b7e1o.png)
+![factura](https://fotos.subefotos.com/97d741cf8f357115c13476f369854813o.png)
 
 **_Moviliario:_**
 
