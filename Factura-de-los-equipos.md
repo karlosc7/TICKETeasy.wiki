@@ -1,4 +1,6 @@
 _**Factura de los equipos comprados para Ticketeasy**_
+
+Los precios son de PCcomponentes y los servidores de la página de DELL.
 ![factura](https://fotos.subefotos.com/97d741cf8f357115c13476f369854813o.png)
 
 **_Moviliario:_**
