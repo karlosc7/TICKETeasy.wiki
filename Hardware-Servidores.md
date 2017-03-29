@@ -14,6 +14,7 @@ Sistema operativo
 
     Microsoft® Windows Server® 2012
     Microsoft Windows Server 2012 R2, x64
+    Ubuntu® Enterprise Linux®
     Red Hat® Enterprise Linux®
     VMware® Vsphere® 2015
     Microsoft® Windows Server® 2016
