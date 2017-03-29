@@ -4,7 +4,7 @@ La idea principal del proyecto es crear un servicio al que puedan acceder una al
 
 1. 	Tener un buen hardware pero sobre todo una buena configuración de apache
 1. 	Controlar cuanta RAM consumo en el proceso apache cuando entra un usuario al sistema de venta de entradas.
-1. 	Cada conexión consume valores diferentes  Sacar media de las conexiones para obtener un valor.
+1. 	Cada conexión consume valores diferentes. Sacar media de las conexiones para obtener un valor.
 1. 	Sumar al resto de servicios que están corriendo en el sistema.
 1. 	Ejemplo con 4 GB de RAM: (4096-800)/10= 329 conexiones
 1. 	Esto sería utópico porque estaríamos consumiendo el 100% de la RAM
