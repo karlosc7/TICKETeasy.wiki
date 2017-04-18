@@ -13,6 +13,7 @@ Esquema y simulación con Packet Tracer.
 _**Rack**_
 
 El rack se encuentra en la sala de CPD. Esta sala esta pensada para poder ampliar en el futuro la cantidad de servidores.
+
 ![Rack](https://fotos.subefotos.com/d63f42389d2b8e93703352e5bab05107o.png)
 
 _**Montaje de la red**_
