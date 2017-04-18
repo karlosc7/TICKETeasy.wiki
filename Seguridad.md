@@ -44,4 +44,5 @@ _**Seguridad Lógica en Servers Ticketeasy (Ubuntu Server 16.04. Almacenamiento 
 1. Permisos FTP (no permitir anónimos).
 1. Actualizaciones automáticas.
 1. Auditoría de seguridad con Lynis.
+
 ![kit](https://www.gestion.org/wp-content/uploads/2012/07/rootkit.jpg)
