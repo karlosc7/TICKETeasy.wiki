@@ -16,6 +16,7 @@ _**Seguridad con las contraseñas y datos de Ticketeasy**_
 1.  Mínimo 8 caracteres 
 1.  El uso de software de seguridad informática como firewall, proxy… 
 1.  Encriptación de los datos. 
+![security]( https://1.bp.blogspot.com/-XLan_fHLysw/V4jGGZUTqDI/AAAAAAAAHyk/5qFImljEiSED6MBZ8-DY7JpgtLrkhurjwCLcB/s1600/seguridad_informatica.jpg)
 
 _**Seguridad física**_
 
