@@ -5,7 +5,7 @@ Los precios son de PCcomponentes y los servidores de la página de DELL.
 
 **_Moviliario:_**
 
-* 7 Mesas 1 Escritorio, 7 Sillas oficina, 3-6 sillas para espera. Diverso material de decoración según necesidades. 1500€
+* 7 Mesas 1 Escritorio, 7 Sillas oficina, 3-6 sillas para espera. Diverso material de decoración. 1500€
 
 _**Alquiler local:**_
 
