@@ -1,4 +1,4 @@
-_**¿por qué es importante la seguridad en el aula del proyecto?**_
+_**¿Por qué es importante la seguridad en el aula del proyecto?**_
 
 La seguridad en la oficina donde tendremos los equipos y el material es muy importante ya que la entrada de los empleados y de gente externa a la empresa (puede suceder que entren clientes o gente no autorizada ). Debido a esto cada usuario tiene una forma de tratar los equipos, diferentes cuentas y formas de acceso a los equipos. Además puede haber material sensible como software, aplicaciones,  bbdd del proyecto Ticketeasy y se debe cuidar la E/S a Internet. Todo esto es lo más habitual en Ticketeasy y puede haber otro tipo de riesgos que veremos.
 
