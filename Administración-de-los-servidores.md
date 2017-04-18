@@ -1,14 +1,19 @@
 _**Administración de los servidores**_
 
-Nombres: Frodo, Gandalf, Aragorn, Legolas
+_**SO:**_ Ubuntu Server, Linux 
 
-User: ticket
+_**Nombres:**_ Frodo, Gandalf, Aragorn, Legolas
 
-Contraseña: *******
+_**User:**_ ticket
 
-Inventariado del Hardware de los servidores con el comando 'lshw -html > invent.html'
+_**Contraseña:**_ *******
 
-Configuración de Apache para máximo rendimiento (ver enlaces):
+Inventariado del Hardware de los servidores con el comando **'lshw -html > invent.html'**
+
+_**Herramientas instaladas en los servidores:**_
+Firewall Squid3, Antivirus ClamAV y Lynis para auditoría de los sistemas.
+
+_**Configuración de Apache para máximo rendimiento de la conexiones (ver enlaces):**_
 https://www.proxadmin.es/blog/configurar-apache-para-maximo-rendimiento/
 http://blackhold.nusepas.com/2010/05/24/configurando-apache-para-la-guerra-alto-rendimiento/
 https://blog.unlugarenelmundo.es/2012/03/11/apache-tunning-ajustando-recursos-en-un-servidor-web-con-poca-memoria/
