@@ -19,3 +19,5 @@ El rack se encuentra en la sala de CPD. Esta sala esta pensada para poder amplia
 _**Montaje de la red**_
 ![herramientas](https://fotos.subefotos.com/c24ff4e41a8bafe91337f01e0bdb77cco.jpg)
 Lo primero de todo será conseguir unas buenas herramientas de red. Comprar unos cables y conectores RJ-45 para montarlos según las normas TIA/EIA T-568 B. Después conectaremos los servidores a la red.
+
+Utilizaremos la infraestructura del edificio, aprovechando el suelo técnico, para poder pasar por así el cableado dentro de tubos aislados.
