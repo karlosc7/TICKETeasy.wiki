@@ -7,7 +7,9 @@ La idea principal del proyecto es crear un servicio al que puedan acceder una al
 1. 	Cada conexión consume valores diferentes. Sacar media de las conexiones para obtener un valor.
 1. 	Sumar al resto de servicios que están corriendo en el sistema.
 1. 	Ejemplo con 4 GB de RAM: (4096-800)/10= 329 conexiones
-1. 	Esto sería utópico porque estaríamos consumiendo el 100% de la RAM
+1. 	Esto sería utópico porque estaríamos consumiendo el 100% de la RAM y el servidor se caería.
+
+La idea principal del proyecto es optimizar este hardware para ofrecer un buen servicio.
 
 _**Servidores encontrados**_
 
