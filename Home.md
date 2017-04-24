@@ -4,7 +4,7 @@ Welcome to the TICKETeasy wiki!
 
 _**IDEA**_
 
-Nuestra empresa facilita el acceso a la venta de entradas de forma fácil, sencilla, sin pérdida de conexiones y con entradas nominativas (uno de los mayores problemas de los sistemas de venta de entradas). De esta manera los clientes accederán a una compra de entradas únicas e intransferibles de una manera eficiente. Para ello crearemos un sistema de servidores que darán acceso a una cantidad grande de usuarios. Ofrecemos alta disponibilidad, autenticidad y confidencialidad en nuestro sistema de venta de entradas. 
+Nuestra empresa facilita el acceso a la venta de entradas para conciertos de forma sencilla, intuitiva, ofreciendo un servicio sin pérdida de conexiones y con entradas nominativas (uno de los mayores problemas de los sistemas de venta de entradas). De esta manera los clientes accederán a una compra de entradas únicas e intransferibles de una manera eficiente. Para ello crearemos un sistema de servidores que darán acceso a una cantidad grande de usuarios. Ofrecemos alta disponibilidad, autenticidad y confidencialidad en nuestro sistema de venta de entradas. 
 
 _**Asignaturas que engloban el proyecto**_
 
