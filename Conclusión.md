@@ -4,4 +4,4 @@ El proyecto me ha servido para poner en práctica lo aprendido en los módulos d
 
 Sobre esta base quería desarrollar mi sistema informático y crear también una red de empresa con la que comenzar este supuesto práctico.
 
-![kepp](https://image.spreadshirtmedia.com/image-server/v1/compositions/1011706136/views/1,width=800,height=800,appearanceId=54,version=1468495391/keep-calm-users-root-is-here-men-s-ringer-t-shirt.jpg)
+![init0](https://fotos.subefotos.com/fbaf443cc54a8316088bd917f80d3128o.png)
