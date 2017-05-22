@@ -7,8 +7,7 @@ Madrid, 30 de Mayo de 2017
 
 Carlos del Cerro Tenorio
 
-CEO Ticketeasy
-Departamento comercial y de desarrollo de Ticketeasy
+CEO Ticketeasy, Departamento comercial y de desarrollo de Ticketeasy
 
 De acuerdo a los resultados del estudio previo a la inicialización de Ticketeasy, exponemos el informe general de la los resultados obtenidos de la encuesta. 
 
