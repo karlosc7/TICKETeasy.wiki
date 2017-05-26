@@ -15,7 +15,7 @@ La muestra obtenida resume que la gente joven es la que utiliza las plataformas 
 
 En general, se aprecia que la gente quiere un sistema que no se caiga y que pueda ofrecer un servicio directo y simple al usuario. En primer lugar, porque muchos de ellos no se sienten identificados con las plataformas actuales, por lo que consideran que no se les toma en cuenta a la hora de aportar ideas o las quejas que aportan, ante la falta de previsión en los sistemas. Lo que queda patente en la muestra es el artazgo ante la espera en servidor virtual. En segundo lugar, podemos observar que hay discrepancia en si debe de haber más soluciones empresariales o con las que hay y mejorarlas sería suficiente. Finalmente, dudan de si las webs son seguras o no ya que los resultados están muy divididos, aquí se observa falta de información en la sociedad sobre la seguridad y las medidas que se deben tomar para utilizar debidamente las herramientas.
 
-Por tal motivo, un 100% de los entrevistados sienten que los sistemas deben mejorar y evitar las colas de espera. Incluso muchos de ellos aportan como dato que están cansados de las mismas.
+Por tal motivo, una gran parte de los entrevistados sienten que los sistemas deben mejorar y evitar las colas de espera. Incluso muchos de ellos aportan como dato que están cansados de las mismas.
 
 Una solución que seguramente daría buenos resultados es la implementación de un sistema virtualizado que cubra las necesidades de los usuarios y que pueda dar servicio a muchos de ellos. Igualmente, crear un sistema eficaz y simple ya que vivimos en una sociedad donde 'lo queremos todo ya' y que el usuario pueda manejar en cómodos pasos.
 
