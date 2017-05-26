@@ -1,5 +1,33 @@
 Antes de lanzar Ticketeasy se ha querido realizar una valoración sobre las demandas de los usuarios. Y estos han sido sus resultados:
 
+![](https://fotos.subefotos.com/d825648d11b9652e817398c4d3388902o.png)
+![](https://fotos.subefotos.com/f628b96377a25f269979fe6c523086f4o.png)
+![](https://fotos.subefotos.com/4ed6dcc26f9c6722305edab6113ae285o.png)
+![](https://fotos.subefotos.com/fa773909a7073a4c786c0e720d535eceo.png)
+![](https://fotos.subefotos.com/f44c6e0c53d166e72b09422f94179e84o.png)
+![](https://fotos.subefotos.com/d9a9a292c1e8bc764c22a96f68cd9f50o.png)
+
+
+
+
+rapidez y eficiencia
+La espera es interminable
+La espera es interminable
+App movil
+Menos ganas de ganar millones y mirar más por los usuarios
+Nada más que añadir
+Qur me reserven una entrada del viña
+que sean capaces de aceptar como mínimo el doble de peticiones
+Más seguridad y facilidades
+Mas agilidad y facilodad
+Facilitar la venta, sin esperas
+No,estoy conforme
+Que todo el mundo tenga las mismas oportunidades de adquirir una entrada
+Rapidez , sin esperas.
+Es un engaño. Las entradas "todas" nunca llegan a ponerse realmente a la venta. Se las quedan los mismos que las venden para después revenderlas. Doy fe. Eso debería estar controlado por las mismas plataformas ya que es un fraude, para los organizadores y para los usuarios.
+Rapidez
+Me gustaría que se simplificasen los pasos de compra y que las entradas se vendiesen por más canales para evitar colapsos y esperas.
+No tengo ninguno,en realidad me gustan
 
 _**INFORME**_
 
