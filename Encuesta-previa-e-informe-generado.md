@@ -9,7 +9,7 @@ Carlos del Cerro Tenorio
 
 CEO Ticketeasy, Departamento comercial y de desarrollo de Ticketeasy
 
-De acuerdo a los resultados del estudio previo a la inicialización de Ticketeasy, exponemos el informe general de la los resultados obtenidos de la encuesta. 
+De acuerdo a los resultados del estudio previo a la inicialización de Ticketeasy, exponemos el informe general de los resultados obtenidos de la encuesta. 
 
 La muestra obtenida resume que la gente joven es la que utiliza las plataformas de venta de entradas online y es la que prueba sus ventajas y sufre de los inconvenientes que muestran.
 
